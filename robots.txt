@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bengali.resilience.4sh.education/sitemap.xml
